@@ -2,8 +2,10 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Espinhos
+  - Chao
   layers:
   - Default
   - TransparentFX
@@ -11,8 +13,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - Chao
+  - Espinhos
   - 
   - 
   - 
@@ -38,6 +40,14 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Ceu
+    uniqueID: 2867216109
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Player
+    uniqueID: 2368804199
+    locked: 0
+  m_RenderingLayers:
+  - Default

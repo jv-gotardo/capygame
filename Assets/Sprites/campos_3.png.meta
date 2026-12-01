@@ -1,0 +1,1508 @@
+fileFormatVersion: 2
+guid: 9285a26ac1833d243b56435c57dc298f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7817934958590544374
+    second: campos_3_0
+  - first:
+      213: 585623326136868253
+    second: campos_3_1
+  - first:
+      213: 8319176629481233397
+    second: campos_3_2
+  - first:
+      213: -7474436984917285154
+    second: campos_3_3
+  - first:
+      213: 7418760581818940016
+    second: campos_3_4
+  - first:
+      213: 8670542550131682083
+    second: campos_3_5
+  - first:
+      213: -5741981498456665861
+    second: campos_3_6
+  - first:
+      213: 997822657976457484
+    second: campos_3_7
+  - first:
+      213: -8293080239021415265
+    second: campos_3_8
+  - first:
+      213: -7266546898840297907
+    second: campos_3_9
+  - first:
+      213: -629157481304238009
+    second: campos_3_10
+  - first:
+      213: -1834733271559550111
+    second: campos_3_11
+  - first:
+      213: -8264400763521883329
+    second: campos_3_12
+  - first:
+      213: 8254313270187824601
+    second: campos_3_13
+  - first:
+      213: -1077747302533941679
+    second: campos_3_14
+  - first:
+      213: 3701041712925242825
+    second: campos_3_15
+  - first:
+      213: -7175645416495297894
+    second: campos_3_16
+  - first:
+      213: -6696950754081769035
+    second: campos_3_17
+  - first:
+      213: 7341405517481813491
+    second: campos_3_18
+  - first:
+      213: -6288941981657614332
+    second: campos_3_19
+  - first:
+      213: -7690594110219539123
+    second: campos_3_20
+  - first:
+      213: 4842352762216320017
+    second: campos_3_21
+  - first:
+      213: 800666171488727847
+    second: campos_3_22
+  - first:
+      213: -9149756853952166354
+    second: campos_3_23
+  - first:
+      213: -2133794918841419158
+    second: campos_3_24
+  - first:
+      213: -8233901488081428439
+    second: campos_3_25
+  - first:
+      213: -336850898594324493
+    second: campos_3_26
+  - first:
+      213: -8060964325423581115
+    second: campos_3_27
+  - first:
+      213: 2439809412838141226
+    second: campos_3_28
+  - first:
+      213: 3194467586721501103
+    second: campos_3_29
+  - first:
+      213: -6263595143628948621
+    second: campos_3_30
+  - first:
+      213: -1968575259849698636
+    second: campos_3_31
+  - first:
+      213: 2543373287163318529
+    second: campos_3_32
+  - first:
+      213: -1265932626410950987
+    second: campos_3_33
+  - first:
+      213: 4342459309356531793
+    second: campos_3_34
+  - first:
+      213: 4597516132201333887
+    second: campos_3_35
+  - first:
+      213: -1290657876411895142
+    second: campos_3_36
+  - first:
+      213: 216605925614620284
+    second: campos_3_37
+  - first:
+      213: -2703813233474720629
+    second: campos_3_38
+  - first:
+      213: -7899709503994819010
+    second: campos_3_39
+  - first:
+      213: 3691622077273387917
+    second: campos_3_40
+  - first:
+      213: 558376759457902946
+    second: campos_3_41
+  - first:
+      213: -7803344140366302256
+    second: campos_3_42
+  - first:
+      213: 1769653766102745431
+    second: campos_3_43
+  - first:
+      213: 573849900654224275
+    second: campos_3_44
+  - first:
+      213: -5812110776001249257
+    second: campos_3_45
+  - first:
+      213: -6106785551411718190
+    second: campos_3_46
+  - first:
+      213: -8367720329207126437
+    second: campos_3_47
+  - first:
+      213: 6650121942046435568
+    second: campos_3_48
+  - first:
+      213: -6476605518953103796
+    second: campos_3_49
+  - first:
+      213: 6465856974872826117
+    second: campos_3_50
+  - first:
+      213: 2255726664435271429
+    second: campos_3_51
+  - first:
+      213: -704218420886300843
+    second: campos_3_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: campos_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2000
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a063a1c839d118390800000000000000
+      internalID: -7817934958590544374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_1
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 513
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d1296ff4d802800800000000000000
+      internalID: 585623326136868253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_2
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 514
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbd5ff4117a37370800000000000000
+      internalID: 8319176629481233397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_3
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 513
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6a6f9d927754890800000000000000
+      internalID: -7474436984917285154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_4
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 514
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07afcf0617bb4f660800000000000000
+      internalID: 7418760581818940016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_5
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 514
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b2286c284f35870800000000000000
+      internalID: 8670542550131682083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_6
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 514
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf010addf326050b0800000000000000
+      internalID: -5741981498456665861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_7
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 514
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09d585bb6af8dd00800000000000000
+      internalID: 997822657976457484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_8
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 514
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f942153167f09ec80800000000000000
+      internalID: -8293080239021415265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_9
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 514
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e58e6681a082b90800000000000000
+      internalID: -7266546898840297907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_10
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 514
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748d41baa98c447f0800000000000000
+      internalID: -629157481304238009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 514
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b4a137fc7b986e0800000000000000
+      internalID: -1834733271559550111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_12
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 515
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33afc0da43fe4d80800000000000000
+      internalID: -8264400763521883329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_13
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 515
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5965e9f263d8270800000000000000
+      internalID: 8254313270187824601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_14
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 514
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15634dad9821b01f0800000000000000
+      internalID: -1077747302533941679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_15
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 513
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5ffc534ddbc5330800000000000000
+      internalID: 3701041712925242825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_16
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 513
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a43ab038cfa6c90800000000000000
+      internalID: -7175645416495297894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_17
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 503
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9fba865c6af03a0800000000000000
+      internalID: -6696950754081769035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_18
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 514
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5a895fb69e1e560800000000000000
+      internalID: 7341405517481813491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_19
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 514
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408b142869039b8a0800000000000000
+      internalID: -6288941981657614332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_20
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 513
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d27ac3765854590800000000000000
+      internalID: -7690594110219539123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_21
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 513
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c090d6e2e733340800000000000000
+      internalID: 4842352762216320017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_22
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 514
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723f14f04a98c1b00800000000000000
+      internalID: 800666171488727847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_23
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 514
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e264cfa6e98850180800000000000000
+      internalID: -9149756853952166354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_24
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 514
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a7cee93dc3362e0800000000000000
+      internalID: -2133794918841419158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_25
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 515
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920a85fb83e4bbd80800000000000000
+      internalID: -8233901488081428439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_26
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 514
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff930774e3435bf0800000000000000
+      internalID: -336850898594324493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_27
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 513
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548f704a7a3b12090800000000000000
+      internalID: -8060964325423581115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_28
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 512
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d2fdbfbb1fbd120800000000000000
+      internalID: 2439809412838141226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_29
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 514
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafc8095857055c20800000000000000
+      internalID: 3194467586721501103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_30
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 514
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b722f176d3319a0800000000000000
+      internalID: -6263595143628948621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_31
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 514
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2590b2b373ea4e0800000000000000
+      internalID: -1968575259849698636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_32
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 514
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10156908780eb4320800000000000000
+      internalID: 2543373287163318529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_33
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 483
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bea235cbf08e6ee0800000000000000
+      internalID: -1265932626410950987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_34
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 475
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150c8c90cb3834c30800000000000000
+      internalID: 4342459309356531793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_35
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 488
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f740df44098adcf30800000000000000
+      internalID: 4597516132201333887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_36
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 486
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92b8e5ef79a61ee0800000000000000
+      internalID: -1290657876411895142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_37
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 485
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e018411f9810300800000000000000
+      internalID: 216605925614620284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_38
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 485
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c2db780302a7ad0800000000000000
+      internalID: -2703813233474720629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_39
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 488
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e8c918f089e5290800000000000000
+      internalID: -7899709503994819010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_40
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 475
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83bed068b64b3330800000000000000
+      internalID: 3691622077273387917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_41
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 475
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261725e44b0cfb700800000000000000
+      internalID: 558376759457902946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_42
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 475
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3375529d3f4b390800000000000000
+      internalID: -7803344140366302256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_43
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 476
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7518cf769b21f8810800000000000000
+      internalID: 1769653766102745431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_44
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 475
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39363eab179b6f700800000000000000
+      internalID: 573849900654224275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_45
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 475
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710c9390b0c375fa0800000000000000
+      internalID: -5812110776001249257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_46
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 460
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7dd9865e6504ba0800000000000000
+      internalID: -6106785551411718190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_47
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 461
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b566bc5d1b2efdb80800000000000000
+      internalID: -8367720329207126437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_48
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 462
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f865b42caaf94c50800000000000000
+      internalID: 6650121942046435568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_49
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 461
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e377458997e16a0800000000000000
+      internalID: -6476605518953103796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_50
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 462
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501d6cb39a65bb950800000000000000
+      internalID: 6465856974872826117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_51
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 462
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5078a003373fd4f10800000000000000
+      internalID: 2255726664435271429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: campos_3_52
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 462
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55719cac31d1a36f0800000000000000
+      internalID: -704218420886300843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      campos_3_0: -7817934958590544374
+      campos_3_1: 585623326136868253
+      campos_3_10: -629157481304238009
+      campos_3_11: -1834733271559550111
+      campos_3_12: -8264400763521883329
+      campos_3_13: 8254313270187824601
+      campos_3_14: -1077747302533941679
+      campos_3_15: 3701041712925242825
+      campos_3_16: -7175645416495297894
+      campos_3_17: -6696950754081769035
+      campos_3_18: 7341405517481813491
+      campos_3_19: -6288941981657614332
+      campos_3_2: 8319176629481233397
+      campos_3_20: -7690594110219539123
+      campos_3_21: 4842352762216320017
+      campos_3_22: 800666171488727847
+      campos_3_23: -9149756853952166354
+      campos_3_24: -2133794918841419158
+      campos_3_25: -8233901488081428439
+      campos_3_26: -336850898594324493
+      campos_3_27: -8060964325423581115
+      campos_3_28: 2439809412838141226
+      campos_3_29: 3194467586721501103
+      campos_3_3: -7474436984917285154
+      campos_3_30: -6263595143628948621
+      campos_3_31: -1968575259849698636
+      campos_3_32: 2543373287163318529
+      campos_3_33: -1265932626410950987
+      campos_3_34: 4342459309356531793
+      campos_3_35: 4597516132201333887
+      campos_3_36: -1290657876411895142
+      campos_3_37: 216605925614620284
+      campos_3_38: -2703813233474720629
+      campos_3_39: -7899709503994819010
+      campos_3_4: 7418760581818940016
+      campos_3_40: 3691622077273387917
+      campos_3_41: 558376759457902946
+      campos_3_42: -7803344140366302256
+      campos_3_43: 1769653766102745431
+      campos_3_44: 573849900654224275
+      campos_3_45: -5812110776001249257
+      campos_3_46: -6106785551411718190
+      campos_3_47: -8367720329207126437
+      campos_3_48: 6650121942046435568
+      campos_3_49: -6476605518953103796
+      campos_3_5: 8670542550131682083
+      campos_3_50: 6465856974872826117
+      campos_3_51: 2255726664435271429
+      campos_3_52: -704218420886300843
+      campos_3_6: -5741981498456665861
+      campos_3_7: 997822657976457484
+      campos_3_8: -8293080239021415265
+      campos_3_9: -7266546898840297907
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
