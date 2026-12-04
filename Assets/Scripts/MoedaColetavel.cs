@@ -16,7 +16,7 @@ public class MoedaColetavel : MonoBehaviour
         {
             if (GerenciadorMoeda.Instancia == null)
             {
-                Debug.LogError("GerenciadorMoedas não encontrado!");
+                Debug.LogError("GerenciadorMoeda não encontrado!");
                 return;
             }
 

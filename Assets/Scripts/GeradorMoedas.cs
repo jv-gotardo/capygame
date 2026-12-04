@@ -61,7 +61,13 @@ public class GeradorMoedas : MonoBehaviour
             Destroy(container.GetChild(i).gameObject);
         }
 
-        int nivel = Mathf.Clamp(nivelMoedaDesbloqueado, 0, 4);
+        int nivel = 0;
+
+        if (GerenciadorMoeda.Instancia != null)
+        {
+            nivel = GerenciadorMoeda.Instancia.nivelMoedaDesbloqueado;
+        }
+
         int[] sequencia = sequencias[nivel];
 
         int layerEspinhos = LayerMask.NameToLayer("Espinhos");

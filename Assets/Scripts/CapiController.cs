@@ -2,6 +2,7 @@
 using UnityEngine;
 using System.Collections;
 using Unity.Cinemachine;
+using UnityEngine.SceneManagement;
 
 public class ControleCapivara : MonoBehaviour
 {
@@ -239,16 +240,11 @@ public class ControleCapivara : MonoBehaviour
         rb.bodyType = RigidbodyType2D.Dynamic;
         rb.gravityScale = 1f;
 
-        // A gravidade fará a capivara cair naturalmente
-        // depois do impulso inicial para cima.
-
         while (transform.position.y > -30f)
         {
             yield return null;
         }
 
-        Debug.Log("FIM DE JOGO");
-
-        Time.timeScale = 0f;
+        SceneManager.LoadScene("MenuPrincipal");
     }
 }

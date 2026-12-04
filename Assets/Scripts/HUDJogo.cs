@@ -13,9 +13,6 @@ public class HUDJogo : MonoBehaviour
     // Ordem: Limão, Lima, Laranja, Tomate, Cebola
     public Sprite[] iconesMoedas = new Sprite[5];
 
-    [Header("Gerenciador")]
-    private GeradorMoedas geradorMoedas;
-
     private void Start()
     {
         if (GerenciadorMoeda.Instancia == null)
@@ -23,9 +20,6 @@ public class HUDJogo : MonoBehaviour
             Debug.LogError("GerenciadorMoeda não encontrado!");
             return;
         }
-
-        if (geradorMoedas == null)
-            geradorMoedas = FindObjectOfType<GeradorMoedas>();
 
         AtualizarSaldo(GerenciadorMoeda.Instancia.saldoAtual);
         AtualizarIconeMoeda();
@@ -39,19 +33,17 @@ public class HUDJogo : MonoBehaviour
 
     public void AtualizarIconeMoeda()
     {
-        if (geradorMoedas == null)
-            geradorMoedas = FindObjectOfType<GeradorMoedas>();
-
-        if (iconeMoeda == null)
+        if (GerenciadorMoeda.Instancia == null || iconeMoeda == null)
             return;
 
-        int nivel = Mathf.Clamp(
-            geradorMoedas.nivelMoedaDesbloqueado,
-            0,
-            4
-        );
+        int nivel = GerenciadorMoeda.Instancia.nivelMoedaDesbloqueado;
 
-        if (iconesMoedas[nivel] != null)
+        if (iconesMoedas != null &&
+            nivel >= 0 &&
+            nivel < iconesMoedas.Length &&
+            iconesMoedas[nivel] != null)
+        {
             iconeMoeda.sprite = iconesMoedas[nivel];
+        }
     }
 }
